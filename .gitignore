@@ -1,0 +1,24 @@
+# Python gereksizleri
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sanal Ortamlar (Asla gönderilmez)
+venv/
+env/
+.env
+
+# IDE Ayarları
+.vscode/
+.idea/
+
+# DATA SCIENCE KRİTİK BÖLÜMÜ
+# Büyük model dosyalarını ve veri setlerini engelle
+models/
+*.bin
+*.h5
+*.pt
+
+# Jupyter Notebook checkpointleri
+.ipynb_checkpoints/

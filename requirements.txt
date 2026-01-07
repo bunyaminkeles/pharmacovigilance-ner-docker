@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+transformers
+# CPU versiyonunu indiriyoruz ki Image boyutu 5GB olmasın
+torch --index-url https://download.pytorch.org/whl/cpu

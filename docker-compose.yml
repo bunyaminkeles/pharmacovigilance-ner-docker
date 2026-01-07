@@ -1,0 +1,13 @@
+services:
+  ner-api:
+    image: pv-ner-app:v2
+    container_name: production-ner-api
+    ports:
+      - "8000:8000"
+    volumes:
+      # Göreceli yol (relative path) kullanıyoruz.
+      # Bulunduğun klasörde 'models' diye bir klasör olduğunu varsayıyoruz.
+      - ./models/pv_model:/app/model_files
+    environment:
+      - MODEL_PATH=/app/model_files
+    restart: always
